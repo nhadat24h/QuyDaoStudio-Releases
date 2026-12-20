@@ -24,3 +24,10 @@ Quỹ Đạo Studio cho macOS
    khi mở lại ứng dụng. Đợi video đang tạo xong trước khi thoát. Nếu cập nhật lỗi,
    cài đè ứng dụng từ https://github.com/nhadat24h/QuyDaoStudio-Releases/releases/latest
    Không xoá thư mục dữ liệu. Không chạy đồng thời với PublicforMAC.
+
+6. Veo2API dùng Google Chrome và tài khoản Google Flow riêng. Mở Veo2API từ
+   thanh bên Studio hoặc http://127.0.0.1:18612/admin, chọn Profile Pool,
+   đăng nhập tài khoản Google Flow rồi bấm Kiểm tra toàn Pool.
+   Quay lại Studio, chọn Clip AI và VEO2APILOCAL. Nhiều ảnh tham chiếu sẽ
+   được dùng để tạo khung đầu bằng Nano Banana 3. Tạo ảnh, clip và nâng cấp
+   1080p có thể sử dụng tín dụng Google Flow. Studio tự tạo khóa nội bộ.
